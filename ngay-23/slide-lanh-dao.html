@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lộ trình trợ lý AI đặt vé · Nhà xe Đồng Hành</title>
+<style>
+  @page { size: 1600px 900px; margin: 0; }
+  :root {
+    --ink: #14213d; --muted: #5b6475; --line: #d9dee7; --bg: #f6f7f9;
+    --accent: #1f5f8b; --now: #1f7a4d; --next: #b7791f; --later: #6b7280; --risk: #b42318;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #fff; }
+  body { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; color: var(--ink); }
+  .slide { width: 1600px; height: 900px; padding: 56px 72px 40px; position: relative; overflow: hidden; page-break-after: always; break-after: page; display: flex; flex-direction: column; }
+  .slide:last-child { page-break-after: auto; break-after: auto; }
+  .kicker { font-size: 18px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-weight: 600; }
+  .headline { margin-top: 14px; font-size: 34px; line-height: 1.28; font-weight: 700; max-width: 1440px; }
+  .headline em { font-style: normal; color: var(--accent); }
+  .grid { margin-top: 26px; display: grid; grid-template-columns: 1fr 1.15fr 1fr; min-height: 0; gap: 22px; flex: 1; }
+  .card { background: var(--bg); border-radius: 14px; padding: 18px 24px; border-top: 5px solid var(--accent); }
+  .card h3 { font-size: 16px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 12px; }
+  .card p, .card li { font-size: 22px; line-height: 1.42; }
+  .card ul { list-style: none; }
+  .card li { margin-bottom: 22px; padding-left: 0; }
+  .tag { display: inline-block; font-size: 14px; font-weight: 700; color: #fff; border-radius: 6px; padding: 2px 9px; margin-right: 8px; vertical-align: 3px; letter-spacing: .03em; }
+  .t-now { background: var(--now); } .t-next { background: var(--next); } .t-later { background: var(--later); }
+  .card.risk { border-top-color: var(--risk); }
+  .card.when { border-top-color: var(--now); }
+  .col { display: flex; flex-direction: column; gap: 22px; }
+  .col .card { flex: 0 0 auto; } .col .card.grow { flex: 1; }
+  .foot { margin-top: 18px; font-size: 14px; color: var(--muted); display: flex; justify-content: space-between; }
+  b { font-weight: 700; }
+  /* trang 2 */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; margin-top: 26px; font-size: 18px; line-height: 1.38; }
+  th, td { text-align: left; vertical-align: top; padding: 11px 16px; border-bottom: 1px solid var(--line); }
+  th { font-size: 17px; color: #fff; }
+  th:first-child { background: transparent; color: var(--muted); width: 170px; }
+  th.now { background: var(--now); border-radius: 10px 0 0 0; } th.next { background: var(--next); } th.later { background: var(--later); border-radius: 0 10px 0 0; }
+  td:first-child { color: var(--muted); font-weight: 600; font-size: 16px; }
+  td.now { background: #eef7f2; } td.next { background: #fbf5ea; } td.later { background: #f3f4f6; }
+  .sub { font-weight: 400; font-size: 14px; opacity: .9; display: block; }
+</style>
+</head>
+<body>
+
+<section class="slide">
+  <div class="kicker">Lộ trình 12 tháng · Trợ lý AI đặt vé qua Zalo · Nhà xe Đồng Hành</div>
+  <h1 class="headline">Đề xuất đưa trợ lý AI vào tổng đài Zalo của Nhà xe Đồng Hành để khách được phản hồi trong <em>≤ 2 phút</em>: <em>ngày 60</em> giao bản AI soạn nháp cho tổng đài viên duyệt; <em>ngày 90</em> quyết định xây phần AI tự trả lời nếu AI tự gửi <em>≥ 50%</em> yêu cầu với <em>0 lỗi nghiêm trọng</em>.</h1>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Ba việc chính</h3>
+      <ul>
+        <li><span class="tag t-now">BÂY GIỜ · 0–3 THÁNG</span><br>Gỡ 3 lỗi nghiêm trọng, bộ đề 300 ca, AI soạn nháp, qua cổng thì tự gửi ca dễ (biên 64%).</li>
+        <li><span class="tag t-next">TIẾP THEO · 3–6 THÁNG</span><br>AI tự trả lời lịch, tự hỏi thông tin thiếu, chuyển người ca khó (biên 82%).</li>
+        <li><span class="tag t-later">SAU NÀY · 6–12 THÁNG</span><br>Khách tự xác nhận phiếu, chỉ khi đạt 300 yêu cầu mỗi ngày.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <div class="card">
+        <h3>Cần gì</h3>
+        <p><b>Người:</b> 3 người-tháng (1 kỹ sư, 2 người chấm bộ đề bán thời gian), 2 tổng đài viên duyệt. <b>Tiền:</b> khoảng 50 triệu đ đến ngày 90 (ước lượng). <b>Dữ liệu:</b> quyền dùng tin Zalo thật đã ẩn danh. <b>Chuyên gia:</b> người phụ trách tuân thủ ký phân loại rủi ro trước khi AI tự trả lời.</p>
+      </div>
+      <div class="card risk">
+        <h3>Rủi ro lớn nhất</h3>
+        <p>Tin nhắn thật khác bộ đề tự tạo nên tổng đài viên phải sửa quá nhiều. <b>Kiểm sớm:</b> ≥ 40% bộ đề lấy từ tin thật trước ngày 45; ngày 60 nếu sửa ≥ 20% trên 500 hội thoại thì dừng việc cho AI tự gửi.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card when grow">
+        <h3>Khi nào xem lại</h3>
+        <p><b>Ngày 30:</b> tỷ lệ sửa, thời gian xử lý tay ≥ 1,8 phút. <b>Ngày 60:</b> cổng cho AI tự gửi. <b>Ngày 90:</b> đi tiếp, sửa, mua sẵn hay dừng. <b>Có mô hình mới hoặc mô hình bị báo ngừng:</b> chạy lại bộ đề, chỉ đổi khi ca đạt không giảm quá 2 điểm %.</p>
+      </div>
+    </div>
+  </div>
+  <div class="foot"><span>Ngày 0 = 2026-12-14 · ngày 60 = 2027-02-12 · ngày 90 = 2027-03-14. Lỗi nghiêm trọng: nói “đã đặt vé”, điền sai chuyến, bịa chuyến không có.</span><span>Số chất lượng: Lab Day 21 (v2: 21/26 ca đạt). Số tiền: ước lượng, tự tin 0,5.</span></div>
+</section>
+
+<section class="slide">
+  <div class="kicker">Phụ lục · Bảng ba tầng</div>
+  <h1 class="headline" style="font-size:32px">Chỉ tầng Bây giờ có ngày giao; tầng Tiếp theo có ngày ra quyết định; tầng Sau này chỉ có điều kiện.</h1>
+  <table>
+    <tr><th></th><th class="now">Bây giờ · 0–3 tháng<span class="sub">Cam kết · giao ngày 60</span></th><th class="next">Tiếp theo · 3–6 tháng<span class="sub">Định hướng · quyết định ngày 90 và 150</span></th><th class="later">Sau này · 6–12 tháng<span class="sub">Khám phá · không hứa ngày</span></th></tr>
+    <tr><td>Việc chính</td><td class="now">AI soạn nháp cho tổng đài viên duyệt (Mức 0 từ ngày 30), qua cổng thì tự gửi ca dễ (Mức 1); nền: prompt v3, bộ đề 300 ca, thông báo AI</td><td class="next">AI tự trả lời lịch và tự hỏi thông tin thiếu, chuyển người ca khó (Mức 2)</td><td class="later">Khách tự xác nhận phiếu tóm tắt (Mức 3); thử AI giữ chỗ tạm</td></tr>
+    <tr><td>Chỉ số</td><td class="now">Sửa &lt; 10%; phản hồi ≤ 2 phút; ngày 90: AI tự gửi ≥ 50%, 0 lỗi nghiêm trọng</td><td class="next">AI tự xử lý ≥ 60%; khiếu nại &lt; 1%</td><td class="later">Sửa phiếu &lt; 2%</td></tr>
+    <tr><td>Cổng</td><td class="now">≥ 500 hội thoại, sửa &lt; 10%, 0 lỗi nghiêm trọng; ca đạt ≥ 94% trên 300 ca</td><td class="next">Đúng ≥ 97% trên 500 ca; 0 lỗi nghiêm trọng trên 1.000 hội thoại</td><td class="later">0 lỗi nghiêm trọng trên 3.000 hội thoại; so sánh hai nhóm</td></tr>
+    <tr><td>Kinh tế</td><td class="now">Giá trị 1.333 đ / yêu cầu (ước lượng); biên Mức 0 16%, Mức 1 64%</td><td class="next">Biên 82%; tiết kiệm ≈ 4,9 triệu đ / tháng</td><td class="later">Biên 88%, chỉ đáng làm khi ≥ 300 yêu cầu mỗi ngày</td></tr>
+    <tr><td>Dừng / bỏ</td><td class="now">NẾU ngày 60 sửa ≥ 20% hoặc 1 vé đặt nhầm do AI THÌ dừng lên Mức 1; NẾU ngày 90 chưa qua cổng THÌ chuyển sang mua sẵn</td><td class="next">Khiếu nại &gt; 1% hai tuần → lùi về Mức 1 trong ngày</td><td class="later">Nền tảng ra trợ lý tương đương → chuyển sang mua</td></tr>
+  </table>
+  <div class="foot" style="margin-top:auto"><span>Mức 0 gợi ý · Mức 1 hỗ trợ có duyệt · Mức 2 tự động một phần · Mức 3 tự động có giám sát. AI không bao giờ tự đặt, giữ, đổi hay hủy vé.</span><span>Chi tiết: ngay-23/3-lo-trinh-ba-tang.md</span></div>
+</section>
+
+</body>
+</html>
